@@ -1,0 +1,156 @@
+[
+  {
+    "product_id": "L001",
+    "All_Products" : "All Products",
+    "product_title": "MacBook Air M3",
+    "product_image": "https://i.ibb.co.com/xSVyRQpf/Mac-Book-Air.jpg",
+    "category": "Laptops",
+    "price": 1399,
+    "description": "Ultra-thin and powerful MacBook Air with Apple M3 chip.",
+    "specification": [
+      "13.6-inch Liquid Retina display",
+      "Apple M3 chip",
+      "Up to 24GB unified memory",
+      "2TB SSD",
+      "18-hour battery life"
+    ],
+    "availability": true,
+    "rating": 4.8
+  },
+  {
+    "product_id": "L002",
+    "All_Products" : "All Products",
+    "product_title": "Lenovo ThinkPad X1 Carbon Gen 11",
+    "product_image": "https://i.ibb.co.com/PyPhQDM/Lenovo-Think-Pad-X1-Carbon.jpg",
+    "category": "Laptops",
+    "price": 1899,
+    "description": "Lightweight business laptop built for performance and reliability.",
+    "specification": [
+      "14-inch WUXGA display",
+      "Intel Core i7 13th Gen",
+      "32GB RAM, 1TB SSD",
+      "Dolby Atmos speakers"
+    ],
+    "availability": true,
+    "rating": 4.7
+  },
+  {
+    "product_id": "P001",
+    "All_Products" : "All Products",
+    "product_title": "Apple iPhone 15 Pro Max",
+    "product_image": "https://i.ibb.co.com/CKQkDdj8/iphone.jpg",
+    "category": "Smartphones",
+    "price": 1299,
+    "description": "Experience the ultimate smartphone with the iPhone 15 Pro Max.",
+    "specification": [
+      "6.7-inch Super Retina XDR display",
+      "A17 Bionic chip",
+      "Triple-camera system (48MP Main, 12MP Telephoto, 12MP Ultrawide)",
+      "LiDAR Scanner",
+      "Up to 2TB storage"
+    ],
+    "availability": true,
+    "rating": 4.8
+  },
+  {
+    "product_id": "A001",
+    "All_Products" : "All Products",
+    "product_title": "Apple AirPods Pro (2nd Gen)",
+    "product_image": "https://i.ibb.co.com/jkjDsRJN/airpods4.jpg",
+    "category": "Accessories",
+    "price": 249,
+    "description": "Next-gen AirPods with advanced noise cancellation and spatial audio.",
+    "specification": [
+      "H2 chip",
+      "Adaptive Transparency",
+      "Up to 6 hours listening time",
+      "MagSafe charging case"
+    ],
+    "availability": true,
+    "rating": 4.9
+  },
+  {
+    "product_id": "L003",
+    "All_Products" : "All Products",
+    "product_title": "Acer Swift X 14",
+    "product_image": "https://i.ibb.co.com/08n5fcG/acer.jpg",
+    "category": "Laptops",
+    "price": 1499,
+    "description": "Slim and powerful laptop ideal for creators and professionals.",
+    "specification": [
+      "14-inch QHD+ display",
+      "AMD Ryzen 9 7940HS",
+      "NVIDIA RTX 4050",
+      "16GB RAM, 1TB SSD"
+    ],
+    "availability": true,
+    "rating": 4.6
+  },
+  {
+    "product_id": "L004",
+    "All_Products" : "All Products",
+    "product_title": "HP Spectre x360 14",
+    "product_image": "https://i.ibb.co.com/tP1jgKMY/HP-Spectre-x360.jpg",
+    "category": "Laptops",
+    "price": 1599,
+    "description": "Convertible laptop with a stunning OLED touchscreen and long battery life.",
+    "specification": [
+      "13.5-inch OLED touchscreen",
+      "Intel Core Ultra 7",
+      "16GB RAM, 1TB SSD",
+      "360° hinge"
+    ],
+    "availability": true,
+    "rating": 4.5
+  },
+  {
+    "product_id": "A002",
+    "All_Products" : "All Products",
+    "product_title": "Apple AirPods (3rd Gen)",
+    "product_image": "https://i.ibb.co.com/XxgfTjHY/airpod.jpg",
+    "category": "Accessories",
+    "price": 179,
+    "description": "Comfortable design with spatial audio and long battery life.",
+    "specification": [
+      "Adaptive EQ",
+      "Sweat and water resistant",
+      "Up to 30 hours total listening time"
+    ],
+    "availability": true,
+    "rating": 4.7
+  },
+  {
+    "product_id": "P002",
+    "All_Products" : "All Products",
+    "product_title": "Samsung Galaxy S24 Ultra",
+    "product_image": "https://i.ibb.co.com/VW5bcF4c/galaxy.jpg",
+    "category": "Smartphones",
+    "price": 1199,
+    "description": "Powerful performance and professional-grade camera system.",
+    "specification": [
+      "6.8-inch QHD+ AMOLED display",
+      "Snapdragon 8 Gen 3",
+      "200MP Quad Camera",
+      "5000mAh battery",
+      "1TB storage option"
+    ],
+    "availability": true,
+    "rating": 4.7
+  },
+  {
+    "product_id": "A003",
+    "All_Products" : "All Products",
+    "product_title": "Logitech G Pro X Wireless Headset",
+    "product_image": "https://i.ibb.co.com/yFPBDXnh/headset.jpg",
+    "category": "Accessories",
+    "price": 229,
+    "description": "Professional-grade wireless gaming headset with Blue VO!CE mic.",
+    "specification": [
+      "PRO-G 50mm drivers",
+      "DTS Headphone:X 2.0 surround sound",
+      "20+ hour battery life"
+    ],
+    "availability": true,
+    "rating": 4.8
+  }
+]
